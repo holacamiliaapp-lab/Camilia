@@ -1,0 +1,28 @@
+# Xcode
+ios/DerivedData/
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# Swift PM
+ios/.build/
+.swiftpm/
+
+# Supabase
+supabase/.branches/
+supabase/.temp/
+
+# Env
+.env
+.env.local
+supabase/.env
+
+# macOS
+.DS_Store
+
+# Secrets
+ios/Secrets.xcconfig
+*.p8
+*.pem

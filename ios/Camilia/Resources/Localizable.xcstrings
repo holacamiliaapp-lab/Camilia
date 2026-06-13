@@ -1,0 +1,1339 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "¡Lo lograste!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You did it!"
+          }
+        }
+      }
+    },
+    "¡Plan completado!" : {
+
+    },
+    "¿Cómo está tu ánimo?" : {
+
+    },
+    "¿Cómo estás ahora?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How are you feeling now?"
+          }
+        }
+      }
+    },
+    "¿Cómo va tu %@ hoy?" : {
+
+    },
+    "¿Hay algo de tu salud que debamos tener en cuenta?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Is there anything about your health we should know?"
+          }
+        }
+      }
+    },
+    "¿Te han invitado?" : {
+
+    },
+    "\"%@\"" : {
+
+    },
+    "%@" : {
+
+    },
+    "%@ · %@ min · %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@ min · %3$@"
+          }
+        }
+      }
+    },
+    "%@ / %@ min" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ / %2$@ min"
+          }
+        }
+      }
+    },
+    "%@ de %@ para la recompensa" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ de %2$@ para la recompensa"
+          }
+        }
+      }
+    },
+    "%@ min" : {
+
+    },
+    "%@ reps" : {
+
+    },
+    "%@ sesiones completadas" : {
+
+    },
+    "%@ x %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ x %2$@"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@. %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@. %2$@"
+          }
+        }
+      }
+    },
+    "%@/100 esta semana" : {
+
+    },
+    "%@%%" : {
+
+    },
+    "%@%% plan" : {
+
+    },
+    "%@d" : {
+
+    },
+    "%@d racha" : {
+
+    },
+    "%@g azúcar" : {
+
+    },
+    "%@g/100" : {
+
+    },
+    "%@s" : {
+
+    },
+    "•" : {
+
+    },
+    "• %@" : {
+
+    },
+    "~%@g proteína" : {
+
+    },
+    "≈ %@ cucharaditas" : {
+
+    },
+    "2" : {
+
+    },
+    "3" : {
+
+    },
+    "3 acciones · ~10 minutos" : {
+
+    },
+    "4" : {
+
+    },
+    "5" : {
+
+    },
+    "5-4-3-2-1" : {
+
+    },
+    "7 DÍAS GRATIS" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 DAYS FREE"
+          }
+        }
+      }
+    },
+    "7 días gratis con todos los módulos (incl. glucosa), personalización por salud, coach ilimitado y modo SOS con voz." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 days free with all modules (incl. glucose), health personalization, unlimited coach and voice SOS mode."
+          }
+        }
+      }
+    },
+    "30 segundos en voz alta: cómo te fue, qué te costó, qué lograste. Mañana tu pronóstico lo tendrá en cuenta." : {
+
+    },
+    "49,99 € / mes" : {
+
+    },
+    "90 días que lo cambian todo" : {
+
+    },
+    "Abrir coach" : {
+
+    },
+    "Acepto y grabo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accept and record"
+          }
+        }
+      }
+    },
+    "Activos según tu perfil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active based on your profile"
+          }
+        }
+      }
+    },
+    "Ahora no" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not now"
+          }
+        }
+      }
+    },
+    "Añadir a mis áreas" : {
+
+    },
+    "Analizando tus respuestas para tu protocolo de hoy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyzing your answers for today's protocol"
+          }
+        }
+      }
+    },
+    "Ánimo hoy" : {
+
+    },
+    "Apple Health no está disponible en este dispositivo." : {
+
+    },
+    "Aún no detectamos wearables. Sigue los pasos de conexión abajo." : {
+
+    },
+    "Aún no has registrado alimentos" : {
+
+    },
+    "Avanzado" : {
+
+    },
+    "Azúcar" : {
+
+    },
+    "Azúcar oculta, etiquetas y platos. Parte del módulo Nutrición de Camilia." : {
+
+    },
+    "Azúcar oculta: %@" : {
+
+    },
+    "Borrar todos mis mensajes de voz" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete all my voice messages"
+          }
+        }
+      }
+    },
+    "Camilia" : {
+
+    },
+    "Camilia está creando tu perfil personalizado..." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camilia is creating your personalized profile..."
+          }
+        }
+      }
+    },
+    "Camilia está pensando..." : {
+
+    },
+    "Camilia lee datos de bienestar desde Apple Health. Conecta Whoop, Oura, Garmin o tu CGM en sus apps y activa la sincronización con Salud." : {
+
+    },
+    "Camilia no sustituye a tu médico." : {
+
+    },
+    "Camilia no sustituye a tu médico. Sigue tu plan de salud." : {
+
+    },
+    "Camilia no sustituye consejo médico o nutricional profesional." : {
+
+    },
+    "Camilia no sustituye consejo médico o nutricional profesional. Consulta a un profesional de salud para decisiones sobre tu alimentación." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camilia does not replace professional medical or nutritional advice. Consult a health professional for decisions about your diet."
+          }
+        }
+      }
+    },
+    "Camilia ofrece apoyo educativo. No sustituye a tu médico, endocrino o nutricionista. Sigue siempre su indicación." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camilia offers educational support. It does not replace your doctor, endocrinologist or nutritionist. Always follow their guidance."
+          }
+        }
+      }
+    },
+    "Camilia personaliza nutrición, protocolo y coach según tus condiciones. No sustituye consejo médico ni calcula dosis de insulina." : {
+
+    },
+    "Camilia Premium" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camilia Premium"
+          }
+        }
+      }
+    },
+    "Camilia usa estos datos para personalizar tu coach y correlacionar hábitos. No sustituye consejo médico." : {
+
+    },
+    "Camilia usará tu perfil y áreas de foco para crear el plan." : {
+
+    },
+    "camilia.app" : {
+
+    },
+    "Camilia+" : {
+
+    },
+    "Camilia+ complementa (no sustituye) la atención de tu médico o endocrino." : {
+
+    },
+    "Canjear" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redeem"
+          }
+        }
+      }
+    },
+    "Cargando precios…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading prices…"
+          }
+        }
+      }
+    },
+    "Cargando sesión…" : {
+
+    },
+    "Centro de datos" : {
+
+    },
+    "Cerrar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Cerrar sesión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out"
+          }
+        }
+      }
+    },
+    "CERTIFICADO DE 8 SEMANAS" : {
+
+    },
+    "Checklist de ayuda real" : {
+
+    },
+    "Ciclo %@ de 3" : {
+
+    },
+    "Coach" : {
+
+    },
+    "Coach de gimnasio" : {
+
+    },
+    "Compártelo y regala 1 mes Premium a un amigo" : {
+
+    },
+    "Completado hoy ✓" : {
+
+    },
+    "completó 8 semanas cuidando su relación con el azúcar" : {
+
+    },
+    "Comprar el programa — %@" : {
+
+    },
+    "Condiciones: %@" : {
+
+    },
+    "Conecta Apple Health para correlacionar sueño, actividad, wearables y glucosa." : {
+
+    },
+    "Conecta Apple Health para seguir entrenos, calorías y minutos de ejercicio." : {
+
+    },
+    "Conecta Apple Salud para ver entrenos, calorías y minutos de ejercicio desde tu reloj o apps de gimnasio." : {
+
+    },
+    "Conectar Apple Health" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect Apple Health"
+          }
+        }
+      }
+    },
+    "Continuar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "Continuar a la técnica" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue to the technique"
+          }
+        }
+      }
+    },
+    "Cuando quieres azúcar, Camilia sabe qué hacer." : {
+
+    },
+    "Cuéntame tu día" : {
+
+    },
+    "Cuéntame tu día (30s)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tell me about your day (30s)"
+          }
+        }
+      }
+    },
+    "Definición" : {
+
+    },
+    "Desbloquear con Premium" : {
+
+    },
+    "Descanso" : {
+
+    },
+    "Descartar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discard"
+          }
+        }
+      }
+    },
+    "desde" : {
+
+    },
+    "Después de 3 días usando Camilia, responde con alguien de confianza:" : {
+
+    },
+    "Día %@" : {
+
+    },
+    "Día %@ de %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Día %1$@ de %2$@"
+          }
+        }
+      }
+    },
+    "Día %@ de 90" : {
+
+    },
+    "Diario" : {
+
+    },
+    "días" : {
+
+    },
+    "días completos" : {
+
+    },
+    "Dile algo a tu próximo tú en crisis (20s)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Say something to your next self in crisis (20s)"
+          }
+        }
+      }
+    },
+    "Ejercicio CBT" : {
+
+    },
+    "El análisis se adapta a tus necesidades. No sustituye consejo médico." : {
+
+    },
+    "El antojo bajará solo. Quédate aquí." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The craving will fade on its own. Stay here."
+          }
+        }
+      }
+    },
+    "El mes de regalo se activa automáticamente cuando tu amiga empieza su suscripción." : {
+
+    },
+    "El modo dúo está incluido en Premium y en la suscripción Dúo (premium para dos)." : {
+
+    },
+    "Empezar mi primer día" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start my first day"
+          }
+        }
+      }
+    },
+    "Empezar mis 90 días hoy" : {
+
+    },
+    "Empezar prueba gratis" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start free trial"
+          }
+        }
+      }
+    },
+    "En cuanto tu compañero/a use el código, veréis vuestras rachas mutuamente." : {
+
+    },
+    "Enlace de afiliado: Camilia puede recibir una comisión, sin coste extra para ti." : {
+
+    },
+    "Enviar ánimo" : {
+
+    },
+    "Fallaste un día, pero tu seguro de racha Premium la mantuvo intacta. Tienes uno al mes — sin culpa, seguimos." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You missed a day, but your Premium streak insurance kept it intact. You get one per month — no guilt, let's keep going."
+          }
+        }
+      }
+    },
+    "Finalizar entrenamiento" : {
+
+    },
+    "Fuentes detectadas" : {
+
+    },
+    "Fuerza" : {
+
+    },
+    "Generando informe..." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating report..."
+          }
+        }
+      }
+    },
+    "Generando tu plan y hábitos personalizados" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating your personalized plan and habits"
+          }
+        }
+      }
+    },
+    "Genial" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Great"
+          }
+        }
+      }
+    },
+    "Graba un mensaje para tu próximo tú al superar un antojo en SOS." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record a message for your next self when you beat a craving in SOS."
+          }
+        }
+      }
+    },
+    "Grabando... %@s" : {
+
+    },
+    "Grabarás un mensaje de 20 segundos para tu próximo momento difícil. El audio se guarda únicamente en tu dispositivo y puedes borrarlo cuando quieras desde Ajustes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You'll record a 20-second message for your next difficult moment. The audio is stored only on your device and you can delete it anytime from Settings."
+          }
+        }
+      }
+    },
+    "Gratis: 1 módulo activo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free: 1 active module"
+          }
+        }
+      }
+    },
+    "Guardar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "Hábito ancla: %@" : {
+
+    },
+    "Habla con tu coach de %@" : {
+
+    },
+    "Hablar con Camilia" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Talk to Camilia"
+          }
+        }
+      }
+    },
+    "Has terminado todas las sesiones. Regenera tu plan para continuar." : {
+
+    },
+    "Hazte Premium" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go Premium"
+          }
+        }
+      }
+    },
+    "Herramientas" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tools"
+          }
+        }
+      }
+    },
+    "Hipertrofia" : {
+
+    },
+    "Hola, soy Camilia" : {
+
+    },
+    "Hoy" : {
+
+    },
+    "IG %@" : {
+
+    },
+    "Informe para tu médico (30 días)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report for your doctor (30 days)"
+          }
+        }
+      }
+    },
+    "Iniciar temporizador (15 min)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start timer (15 min)"
+          }
+        }
+      }
+    },
+    "Intermedio" : {
+
+    },
+    "Invita y gana" : {
+
+    },
+    "La recompensa se desbloquea en el día 90 con %@+ sesiones completadas." : {
+
+    },
+    "La suscripción se renueva automáticamente. Cancela en Ajustes → Apple ID → Suscripciones al menos 24 h antes del fin del periodo de prueba o de facturación." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The subscription renews automatically. Cancel in Settings → Apple ID → Subscriptions at least 24h before the end of the trial or billing period."
+          }
+        }
+      }
+    },
+    "Las personas que hacen el detox con alguien lo mantienen mucho más. Invita a tu compañero/a y cuidaos mutuamente." : {
+
+    },
+    "Las recaídas son parte del proceso. Aquí no hay culpa, solo aprendizaje." : {
+
+    },
+    "Listo, sigo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done, moving on"
+          }
+        }
+      }
+    },
+    "Lo superé ✓" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I beat it ✓"
+          }
+        }
+      }
+    },
+    "Marcar como completada" : {
+
+    },
+    "Marcar hecho" : {
+
+    },
+    "Mejor acompañado/a" : {
+
+    },
+    "MEJOR PARA TI" : {
+
+    },
+    "mejor racha" : {
+
+    },
+    "Mensaje de tu yo que venció" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Message from the you who won"
+          }
+        }
+      }
+    },
+    "Mensajes hoy: %@/3 (todos los módulos)" : {
+
+    },
+    "Mi diario" : {
+
+    },
+    "Mi perfil de salud" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My health profile"
+          }
+        }
+      }
+    },
+    "MI SEMANA" : {
+
+    },
+    "Micro-hábitos de hoy" : {
+
+    },
+    "Mis áreas de foco" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My focus areas"
+          }
+        }
+      }
+    },
+    "Modo dúo" : {
+
+    },
+    "Modo SOS · %@" : {
+
+    },
+    "Modos contextuales" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contextual modes"
+          }
+        }
+      }
+    },
+    "Modos de entreno" : {
+
+    },
+    "Necesito hablar más" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I need to talk more"
+          }
+        }
+      }
+    },
+    "Necesito hablar más con Camilia" : {
+
+    },
+    "Ninguna / Prefiero no decir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None / Prefer not to say"
+          }
+        }
+      }
+    },
+    "No hay ejercicios en esta sesión." : {
+
+    },
+    "No hay sesión para hoy." : {
+
+    },
+    "Opcional. Camilia no sustituye consejo médico ni calcula dosis de insulina." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optional. Camilia does not replace medical advice or calculate insulin doses."
+          }
+        }
+      }
+    },
+    "Orientativo de bienestar. No sustituye consejo médico." : {
+
+    },
+    "Orientativo. No sustituye consejo médico." : {
+
+    },
+    "Pago único. No es una suscripción." : {
+
+    },
+    "Paso %@ de %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Paso %1$@ de %2$@"
+          }
+        }
+      }
+    },
+    "Pasos para conectar" : {
+
+    },
+    "Patrones detectados" : {
+
+    },
+    "Plan" : {
+
+    },
+    "Plan base incluido. Premium personaliza con IA." : {
+
+    },
+    "Plan completado. Regenera para continuar." : {
+
+    },
+    "Plazas limitadas: abrimos por orden de lista" : {
+
+    },
+    "Por completar 8 semanas, tienes un código para regalar 1 mes de Camilia Premium a quien tú quieras." : {
+
+    },
+    "Post-entreno: prioriza proteína (20-30g) y carbohidratos de calidad. Escanea tu batido o comida para revisar azúcar oculta." : {
+
+    },
+    "Pregunta %@ de %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Pregunta %1$@ de %2$@"
+          }
+        }
+      }
+    },
+    "Preparando tu primer día..." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing your first day..."
+          }
+        }
+      }
+    },
+    "Principiante" : {
+
+    },
+    "Programa 90 días" : {
+
+    },
+    "Progreso por área" : {
+
+    },
+    "Prompt: %@" : {
+
+    },
+    "Prueba · %@d" : {
+
+    },
+    "Prueba Camilia Premium" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try Camilia Premium"
+          }
+        }
+      }
+    },
+    "Qué incluye" : {
+
+    },
+    "Quiero recovery y strain" : {
+
+    },
+    "Racha: %@ días" : {
+
+    },
+    "Ranking según tu perfil de bienestar. No es consejo médico." : {
+
+    },
+    "Recaí" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I relapsed"
+          }
+        }
+      }
+    },
+    "Recordatorios en horas críticas" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Critical hour reminders"
+          }
+        }
+      }
+    },
+    "Regenerar perfil de salud" : {
+
+    },
+    "Registra entrenos en Apple Salud o tu app de gimnasio favorita para verlos aquí." : {
+
+    },
+    "Registro nutricional" : {
+
+    },
+    "Registros recientes" : {
+
+    },
+    "Respira 4-7-8" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breathe 4-7-8"
+          }
+        }
+      }
+    },
+    "Respiración 4-7-8" : {
+
+    },
+    "Restaurar compras" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore purchases"
+          }
+        }
+      }
+    },
+    "Retos de hoy" : {
+
+    },
+    "Rutina de hoy: %@" : {
+
+    },
+    "Salud · %@ de %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Salud · %1$@ de %2$@"
+          }
+        }
+      }
+    },
+    "Salud y dispositivos" : {
+
+    },
+    "Seguimos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let's continue"
+          }
+        }
+      }
+    },
+    "Semana: %@%% completada" : {
+
+    },
+    "Serie %@" : {
+
+    },
+    "Sesiones (%@)" : {
+
+    },
+    "Siempre incluido" : {
+
+    },
+    "Sigue las instrucciones de tu coach." : {
+
+    },
+    "Siguiente paso" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next step"
+          }
+        }
+      }
+    },
+    "Sin entrenos registrados esta semana. ¿Vas al gimnasio hoy?" : {
+
+    },
+    "Situación: %@" : {
+
+    },
+    "Stack de hábitos" : {
+
+    },
+    "Swap del día: %@" : {
+
+    },
+    "Te avisaremos en la app cuando se abra tu plaza." : {
+
+    },
+    "Técnica rápida (60s): respira 4 segundos in, 4 segundos out." : {
+
+    },
+    "TEMPORADA" : {
+
+    },
+    "Timeline de bienestar" : {
+
+    },
+    "Tip: combina proteína + fibra en cada comida principal." : {
+
+    },
+    "Todas las áreas" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All areas"
+          }
+        }
+      }
+    },
+    "Tu amiga recibe 14 días de Premium gratis. Cuando se suscribe, tú ganas 1 mes." : {
+
+    },
+    "Tu bienestar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your wellbeing"
+          }
+        }
+      }
+    },
+    "Tu certificado de 8 semanas" : {
+
+    },
+    "Tu checklist" : {
+
+    },
+    "Tu coach IA + una nutricionista humana real" : {
+
+    },
+    "Tu código de invitación" : {
+
+    },
+    "Tu compañero/a lo verá en su próxima visita." : {
+
+    },
+    "Tu día con Camilia" : {
+
+    },
+    "Tu perfil de salud" : {
+
+    },
+    "Tu resumen compartible de la semana" : {
+
+    },
+    "Tu semana Camilia" : {
+
+    },
+    "Tu sesión de hoy" : {
+
+    },
+    "Tu versión a 90 días, que ya pasó por esto, te espera al otro lado." : {
+
+    },
+    "Tu versión a 90 días, recreada por IA desde tu propia historia. No es una predicción real." : {
+
+    },
+    "Tu voz alimenta el pronóstico de mañana" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your voice feeds tomorrow's forecast"
+          }
+        }
+      }
+    },
+    "Tu voz se guarda solo en este dispositivo. Puedes borrarla en Ajustes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your voice is stored only on this device. You can delete it in Settings."
+          }
+        }
+      }
+    },
+    "Tu yo del futuro" : {
+
+    },
+    "Tu yo del futuro está escribiendo..." : {
+
+    },
+    "Tus áreas, en un solo plan" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your areas, in a single plan"
+          }
+        }
+      }
+    },
+    "Tus mensajes de voz se guardan solo en este dispositivo." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your voice messages are stored only on this device."
+          }
+        }
+      }
+    },
+    "Tus reflexiones de sesiones aparecerán aquí cuando escribas en ejercicios de salud mental o completes sesiones." : {
+
+    },
+    "Un programa con principio y final: tu detox completo guiado día a día. Si completas el 80% de las sesiones, te regalamos 1 mes de Premium." : {
+
+    },
+    "Una suscripción. Todo tu bienestar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One subscription. All your wellbeing."
+          }
+        }
+      }
+    },
+    "Unirme a la lista de espera" : {
+
+    },
+    "Usa Camilia unos días (protocolo, SOS o sesiones) y aquí verás un resumen honesto de tu semana." : {
+
+    },
+    "Ver alternativa: %@" : {
+
+    },
+    "Ver plan" : {
+
+    },
+    "Ver planes Premium" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See Premium plans"
+          }
+        }
+      }
+    },
+    "Verificar conexión" : {
+
+    },
+    "Ya leemos sueño y HRV desde Salud, pero Whoop no comparte recovery ni strain ahí. Estamos preparando conexión directa." : {
+
+    }
+  },
+  "version" : "1.0"
+}

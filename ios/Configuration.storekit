@@ -1,0 +1,123 @@
+{
+  "identifier" : "CamiliaStore",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "39.99",
+      "familyShareable" : false,
+      "internalID" : "program90",
+      "localizations" : [
+        {
+          "description" : "Programa completo de 90 días sin azúcar con recompensa al completarlo",
+          "displayName" : "Programa 90 días",
+          "locale" : "es"
+        }
+      ],
+      "productID" : "com.camilia.app.program90",
+      "referenceName" : "Program 90 Days",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "reportsingle",
+      "localizations" : [
+        {
+          "description" : "Informe PDF de 30 días de actividad para compartir con tu médico",
+          "displayName" : "Informe para tu médico",
+          "locale" : "es"
+        }
+      ],
+      "productID" : "com.camilia.app.report.single",
+      "referenceName" : "Single Medical Report",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "camilia",
+    "_developerTeamID" : "DR4A486VN4",
+    "_lastSynchronizedDate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "premium",
+      "localizations" : [],
+      "name" : "Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "12.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "monthly",
+          "introductoryOffer" : {
+            "internalID" : "trial_7d_monthly",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W",
+            "numberOfPeriods" : 1,
+            "displayPrice" : "0"
+          },
+          "localizations" : [
+            {
+              "description" : "Todos los módulos: azúcar, gimnasio, ansiedad, sueño, salud mental, hábitos y nutrición",
+              "displayName" : "Camilia Premium Mensual",
+              "locale" : "es"
+            }
+          ],
+          "productID" : "com.camilia.app.premium.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Premium Monthly",
+          "subscriptionGroupID" : "premium",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "109.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Todo Camilia Premium por un año — una suscripción, todo tu bienestar",
+              "displayName" : "Camilia Premium Anual",
+              "locale" : "es"
+            }
+          ],
+          "productID" : "com.camilia.app.premium.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Premium Yearly",
+          "subscriptionGroupID" : "premium",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "14.99",
+          "familyShareable" : true,
+          "groupNumber" : 3,
+          "internalID" : "duo",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Premium para ti y tu compañero/a de detox — compartid racha y apoyo mutuo",
+              "displayName" : "Camilia Premium Dúo",
+              "locale" : "es"
+            }
+          ],
+          "productID" : "com.camilia.app.premium.duo",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Premium Duo",
+          "subscriptionGroupID" : "premium",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
